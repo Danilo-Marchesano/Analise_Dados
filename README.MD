@@ -17,5 +17,5 @@ O sistema lê um arquivo CSV com dados de vendas, processa as informações e ge
 
 ## 🧠 Tecnologias utilizadas
 
-- Python 3
+- Python 3.13
 - Biblioteca CSV (padrão do Python)
